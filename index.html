@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>TPG Logger サポート</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --dim: #555; --bg: #fff; --card: #f5f5f7; --line: #d2d2d7; --accent: #c2410c; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --dim: #a1a1a6; --bg: #111; --card: #1c1c1e; --line: #3a3a3c; --accent: #fb923c; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif; line-height: 1.75; -webkit-text-size-adjust: 100%; }
+  header, main, footer { max-width: 42em; margin: 0 auto; padding: 0 1.1em; }
+  header { padding-top: 2em; padding-bottom: .4em; border-bottom: 1px solid var(--line); }
+  .app { font-size: .9em; color: var(--accent); font-weight: 700; letter-spacing: .04em; margin: 0; }
+  h1 { font-size: 1.5em; margin: .1em 0 .3em; }
+  nav a { margin-right: 1.2em; font-size: .95em; }
+  h2 { font-size: 1.12em; margin-top: 2em; padding-bottom: .2em; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 1em; margin: 1.4em 0 .2em; }
+  a { color: var(--accent); }
+  .note { background: var(--card); border-left: 4px solid var(--accent); padding: .7em 1em; border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95em; }
+  th, td { border: 1px solid var(--line); padding: .4em .6em; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  footer { margin-top: 3em; padding-top: 1em; padding-bottom: 2.5em; border-top: 1px solid var(--line); color: var(--dim); font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <p class="app">TPG Logger</p>
+  <h1>サポート</h1>
+  <nav><a href="index.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</header>
+<main>
+<p>TPG Logger は、車載ロガー基板と Bluetooth でつなぎ、サーキットの走行を記録して、周回のタイムとベストを振り返る iPhone のアプリです。車の値のメーター表示、周回の計測、走行の比較と分析、故障コードの読み取り（読むだけ）ができます。</p>
+
+<p class="note"><strong>基板が必要です。</strong>アプリだけでは、車の値の表示と記録はできません。基板はアプリに付いていません。<strong>基板は作者が直接販売しています。</strong>購入と対応する車種については、下の問い合わせ先へご連絡ください。基板が無くても、最初の画面の「デモを見る」で、作り物のデータを使ってアプリを試せます。</p>
+
+<h2>問い合わせ</h2>
+<p>メール: ryangcooper0724@gmail.com</p>
+<p>基板の購入、使い方、不具合のご連絡はこちらへ。</p>
+
+<h2>よくある質問</h2>
+
+<h3>基板が見つからない・つながらない</h3>
+<ul>
+  <li>車のキーを ON にしてから探してください。</li>
+  <li>iPhone の「設定」→「TPG Logger」で Bluetooth が許可されているかを確かめてください。</li>
+  <li>アプリの「基板」のタブ →「接続の診断」で、質問に答えながら原因を切り分けられます。つなぎ方は同じタブの「つなぎ方の案内」にあります。</li>
+</ul>
+
+<h3>基板が無いけれど試したい（デモの見方）</h3>
+<ul>
+  <li>最初の画面の「デモを見る」を押します。あとからは「設定」（右上の歯車）→「このアプリ」→「デモを見る」からも開けます。</li>
+  <li>「ライブ」でメーター、「周回」の「記録を始める」で記録と周回の計測（止める時はボタンを長押し）、「走行」でデモの走行の分析、「診断」の「まとめて診断」で故障コードの読み取りを試せます。デモのデータは作り物です。</li>
+</ul>
+
+<h3>データはどこにあり、どう消すか</h3>
+<ul>
+  <li>走行の記録と位置は iPhone の中だけに保存します。アカウントは無く、作者のサーバーへ送られることはありません。</li>
+  <li>走行は「走行」の一覧の「…」から 1 件ずつ、または「設定」→「データ」→「容量と走行の全消去」でまとめて消せます。アプリを削除すると、端末の中のデータは全部消えます。</li>
+  <li>機種変更の時は「設定」→「データ」→「バックアップと移行」でバックアップを作り、新しい iPhone の最初の画面の「前のスマホから移す」で読み込みます。</li>
+</ul>
+
+<h3>不具合の報告の送り方</h3>
+<ul>
+  <li>「設定」（右上の歯車）→「困ったとき」→「不具合の報告」で報告を作り、「共有する」から、ご自分のメールでこの頁の問い合わせ先へ送ってください。</li>
+  <li>報告に位置は入りません。中身は<a href="privacy.html">プライバシーポリシー</a>の 4 にあります。</li>
+</ul>
+
+<h3>記録の始め方と止め方</h3>
+<ul>
+  <li>「周回」のタブの「記録を始める」で始まり、同じボタンの長押しで止まります。画面を消しても、ホームに戻っても記録は続きます。アプリを上へスワイプして閉じると止まります。</li>
+  <li>運転中は操作しないでください。始める・止めるのは止まっている時にしてください。診断は故障コードなどを読むだけで、車へ書き込みません。</li>
+</ul>
+</main>
+<footer>
+  <p><a href="privacy.html">プライバシーポリシー</a></p>
+  <p>最後の更新: 2026年12月15日</p>
+  <p>TPG Logger</p>
+</footer>
+</body>
+</html>

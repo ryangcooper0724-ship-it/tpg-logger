@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>TPG Logger プライバシーポリシー</title>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --dim: #555; --bg: #fff; --card: #f5f5f7; --line: #d2d2d7; --accent: #c2410c; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --dim: #a1a1a6; --bg: #111; --card: #1c1c1e; --line: #3a3a3c; --accent: #fb923c; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", system-ui, sans-serif; line-height: 1.75; -webkit-text-size-adjust: 100%; }
+  header, main, footer { max-width: 42em; margin: 0 auto; padding: 0 1.1em; }
+  header { padding-top: 2em; padding-bottom: .4em; border-bottom: 1px solid var(--line); }
+  .app { font-size: .9em; color: var(--accent); font-weight: 700; letter-spacing: .04em; margin: 0; }
+  h1 { font-size: 1.5em; margin: .1em 0 .3em; }
+  nav a { margin-right: 1.2em; font-size: .95em; }
+  h2 { font-size: 1.12em; margin-top: 2em; padding-bottom: .2em; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 1em; margin: 1.4em 0 .2em; }
+  a { color: var(--accent); }
+  .note { background: var(--card); border-left: 4px solid var(--accent); padding: .7em 1em; border-radius: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: .95em; }
+  th, td { border: 1px solid var(--line); padding: .4em .6em; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  footer { margin-top: 3em; padding-top: 1em; padding-bottom: 2.5em; border-top: 1px solid var(--line); color: var(--dim); font-size: .9em; }
+</style>
+</head>
+<body>
+<header>
+  <p class="app">TPG Logger</p>
+  <h1>プライバシーポリシー</h1>
+  <nav><a href="index.html">サポート</a><a href="privacy.html">プライバシーポリシー</a></nav>
+</header>
+<main>
+<p>このポリシーは、iPhone のアプリ「TPG Logger」（以下「アプリ」）が扱う情報について説明します。</p>
+
+<h2>1. 概要</h2>
+<ul>
+  <li>アプリには、アカウント・ログイン・解析・広告・トラッキングの仕組みはありません。</li>
+  <li>走行の記録と位置は、端末の中だけに保存します。アプリが作者のサーバーへ自動で送る物はありません（作者はサーバーを持っていません）。</li>
+  <li>作者が受け取るのは、利用者が自分で送ることを選んだ「不具合の報告」と、それを送ったメールの差出人のアドレス（下の 4）だけです。</li>
+</ul>
+
+<h2>2. 端末の中に保存する物</h2>
+<ul>
+  <li>基板から受けた車の値、走行の記録、周回、コース、診断で読んだ結果、車と基板の名前、設定。</li>
+  <li>位置（緯度・経度）。<strong>記録している間だけ</strong>取り、走行の記録として端末の中に保存します。位置の許可は「使用中のみ」を求めます。</li>
+  <li>表示した地図の画像（次に開く時のため）。</li>
+</ul>
+<p>これらは作者には届きません。消し方は下の 6 にあります。</p>
+
+<h2>3. 外へ出る通信</h2>
+<ul>
+  <li><strong>地図</strong>: 国土地理院の地図と写真の画像（地理院タイル）を、国土地理院のサーバーから読み込みます。その際、端末の IP アドレスと、表示する地図の範囲が国土地理院へ伝わります。国土地理院での扱いは国土地理院の定めによります。</li>
+  <li><strong>このポリシーの頁</strong>: アプリの「情報」の画面から開くと、Safari などでこの頁を読み込みます。</li>
+  <li>このほかに、アプリが自分から外へ送る物はありません。基板とは Bluetooth で直接つなぎ、インターネットは通りません。</li>
+</ul>
+
+<h2>4. 作者が受け取る物（不具合の報告）</h2>
+<p>「設定」→「困ったとき」→「不具合の報告」で、利用者が iOS の共有の画面から送り先（ご自分のメールなど）を選んで送った時だけ、作者に届きます。アプリが自動で送ることはありません。</p>
+<table>
+  <tr><th>入る物</th><th>中身</th></tr>
+  <tr><td>異常終了の記録</td><td>アプリが異常に終わった時の記録</td></tr>
+  <tr><td>アプリの記録（ログ）</td><td>アプリの動き・基板と接続の出来事。行ごとに日時が入ります（アプリを使った日時と記録の日時が分かります）</td></tr>
+  <tr><td>端末と版</td><td>アプリの版、OS の版、端末の機種名</td></tr>
+  <tr><td>設定と統計</td><td>アプリの設定（<strong>車と基板の名前</strong>を含みます。秘密の値は入りません）、基板の情報、受信の統計、走行ごとの健康の要約（開始の日時・長さ・基板の名前・切断の回数など）</td></tr>
+  <tr><td>最新の走行の値</td><td>走り始めからの経過時間・距離・速さ・周回の時間と区間、回転・車速・ギア・水温・吸気温・吸気圧・スロットル・電圧・空燃比など決めた車の値</td></tr>
+  <tr><td>メールアドレス</td><td>メールで送った場合の差出人のアドレス（メールのアプリが付けます）</td></tr>
+</table>
+<p><strong>入らない物</strong>: 位置（緯度・経度）と、走った道の形や場所が分かる物（軌跡・コース・地図の範囲・向きや曲がりの分かる値〔舵角・車輪速・G・方位〕）。</p>
+<p><strong>使い道</strong>: 不具合の調べと、その返信にだけ使います。ほかの目的に使わず、第三者に渡しません。</p>
+
+<h2>5. 利用者が自分で渡すファイル</h2>
+<ul>
+  <li><strong>共有のファイル</strong>（走行・コースなど）: 利用者が iOS の共有の画面で相手を選んだ時だけ、その相手に渡ります。作者には届きません。走行とコースには<strong>位置が含まれる場合があります</strong>（作る画面で位置を外せます）。</li>
+  <li><strong>バックアップ</strong>: 利用者が選んだ保存先へ書き出します。作者には届きません。</li>
+</ul>
+
+<h2>6. 保存の期間と消し方</h2>
+<ul>
+  <li><strong>端末の中の物</strong>: 利用者が消すまで端末の中に残ります。走行は一覧の「…」から 1 件ずつ、または「設定」→「データ」→「容量と走行の全消去」でまとめて消せます。アプリを削除すると、端末の中のアプリのデータは全部消えます。</li>
+  <li><strong>不具合の報告とメールアドレス</strong>: 調べと返信が済んだら消します。届いた報告を消してほしい時は、下の問い合わせ先へご連絡ください。確かめた上で消します。</li>
+</ul>
+
+<h2>7. 許可とその取り消し</h2>
+<ul>
+  <li><strong>Bluetooth</strong>: 基板とつなぐため。</li>
+  <li><strong>位置</strong>（使用中のみ）: 記録中の位置と周回の計測のため。取り消すと、記録に iPhone の位置が入りません（基板に GPS がある場合は基板の位置を使います）。</li>
+  <li><strong>通知</strong>: 水温などの車の警告を、アプリが裏にある時にも知らせるため。最初の通知の前に許可を求めます。音はアプリの「設定」→「警告の音」で切れます。</li>
+  <li>どの許可も、iPhone の「設定」→「TPG Logger」でいつでも取り消せます。不具合の報告は、送らないことを選べます。</li>
+</ul>
+
+<h2>8. 第三者</h2>
+<p>アプリには、解析・広告・トラッキングのための第三者のコード（SDK）は入っていません。作者が受け取った情報を第三者に売ったり渡したりしません。</p>
+
+<h2>9. 子ども</h2>
+<p>アプリは子ども向けではなく、子どもの情報を意図して集めません。</p>
+
+<h2>10. 問い合わせ</h2>
+<p>メール: ryangcooper0724@gmail.com</p>
+
+<h2>11. 改定</h2>
+<p>このポリシーを変える時は、この頁で知らせます。</p>
+</main>
+<footer>
+  <p><a href="index.html">サポート</a></p>
+  <p>最後の更新: 2026年12月15日</p>
+  <p>TPG Logger</p>
+</footer>
+</body>
+</html>
